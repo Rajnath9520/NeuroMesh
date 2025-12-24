@@ -1,0 +1,20 @@
+
+.node-scroll-container {
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 6px;
+  scroll-behavior: smooth;
+}
+
+.node-scroll-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.node-scroll-container::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 4px;
+}
+
+.node-scroll-container::-webkit-scrollbar-track {
+  background: transparent;
+}
